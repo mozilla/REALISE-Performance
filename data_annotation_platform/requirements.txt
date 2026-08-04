@@ -3,7 +3,7 @@ attrs==21.2.0
 blinker==1.4
 cffi==1.14.6
 click==8.0.1
-cryptography==41.0.4
+cryptography==50.0.0
 dnspython==2.1.0
 dominate==2.6.0
 email-validator==1.1.3
